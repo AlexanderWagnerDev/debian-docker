@@ -4,23 +4,27 @@
 [![Docker](https://img.shields.io/badge/Docker-Debian-A81D33?style=flat-square&logo=debian)](https://www.docker.com/)
 [![GitHub](https://img.shields.io/github/license/AlexanderWagnerDev/debian-docker?style=flat-square)](https://github.com/AlexanderWagnerDev/debian-docker)
 
-Minimal Debian Docker image with automatic security updates and optimized for production deployments.
+Minimal Debian Docker image with automatic security updates and optimized for production
+deployments.
 
 ---
 
 ## 🚀 Quick Start
 
 ### Docker Hub
+
 ```bash
 docker pull alexanderwagnerdev/debian:latest
 ```
 
 ### GitHub Container Registry
+
 ```bash
 docker pull ghcr.io/alexanderwagnerdev/debian-docker:latest
 ```
 
 ### Run
+
 ```bash
 docker run -it alexanderwagnerdev/debian:latest
 ```
@@ -38,17 +42,20 @@ docker run -it alexanderwagnerdev/debian:latest
 If you prefer to build the Docker image yourself:
 
 1. **Clone the repository**:
+
    ```bash
    git clone https://github.com/AlexanderWagnerDev/debian-docker.git
    cd debian-docker
    ```
 
 2. **Build the image**:
+
    ```bash
    docker build -t debian-docker .
    ```
 
 3. **Run the container**:
+
    ```bash
    docker run -it debian-docker
    ```
@@ -63,8 +70,10 @@ If you prefer to build the Docker image yourself:
 ## 🔗 Links
 
 - **Docker Hub:** [alexanderwagnerdev/debian](https://hub.docker.com/r/alexanderwagnerdev/debian)
-- **GitHub Container Registry:** [ghcr.io/alexanderwagnerdev/debian-docker](https://github.com/AlexanderWagnerDev/debian-docker/pkgs/container/debian-docker)
-- **GitHub Repository:** [AlexanderWagnerDev/debian-docker](https://github.com/AlexanderWagnerDev/debian-docker)
+- **GitHub Container Registry:**
+  [ghcr.io/alexanderwagnerdev/debian-docker](https://github.com/AlexanderWagnerDev/debian-docker/pkgs/container/debian-docker)
+- **GitHub Repository:**
+  [AlexanderWagnerDev/debian-docker](https://github.com/AlexanderWagnerDev/debian-docker)
 
 ## 📄 License
 
@@ -72,30 +81,34 @@ This project is open source and available under the GPL 3.0 License.
 
 ---
 
-# 🐳 Debian Docker (Deutsch)
+## 🐳 Debian Docker (Deutsch)
 
-Minimales Debian Docker-Image mit automatischen Sicherheitsupdates und optimiert für Produktiv-Umgebungen.
+Minimales Debian Docker-Image mit automatischen Sicherheitsupdates und optimiert für
+Produktiv-Umgebungen.
 
 ---
 
-## 🚀 Schnellstart
+### 🚀 Schnellstart
 
-### Docker Hub
+#### Docker Hub
+
 ```bash
 docker pull alexanderwagnerdev/debian:latest
 ```
 
-### GitHub Container Registry
+#### GitHub Container Registry
+
 ```bash
 docker pull ghcr.io/alexanderwagnerdev/debian-docker:latest
 ```
 
-### Ausführen
+#### Ausführen
+
 ```bash
 docker run -it alexanderwagnerdev/debian:latest
 ```
 
-## ✨ Features
+### ✨ Features
 
 - 💎 Basiert auf aktuellem Debian stable
 - 🔄 Automatische Sicherheitsupdates beim Build
@@ -103,39 +116,44 @@ docker run -it alexanderwagnerdev/debian:latest
 - 🪶 Minimaler Speicherbedarf mit Cache-Bereinigung
 - 🏢 Stabil und zuverlässige Basis für Produktiv-Systeme
 
-## 🔧 Selbst bauen
+### 🔧 Selbst bauen
 
 Falls du das Docker-Image selbst erstellen möchtest:
 
 1. **Repository klonen**:
+
    ```bash
    git clone https://github.com/AlexanderWagnerDev/debian-docker.git
    cd debian-docker
    ```
 
 2. **Image bauen**:
+
    ```bash
    docker build -t debian-docker .
    ```
 
 3. **Container starten**:
+
    ```bash
    docker run -it debian-docker
    ```
 
-## 📦 Inhalt
+### 📦 Inhalt
 
 - Aktuelles Debian stable Basis-Image
 - Aktualisierte System-Pakete
 - Bereinigter Paket-Cache für minimale Größe
 - Optimiert für Produktiv-Einsatz
 
-## 🔗 Links
+### 🔗 Links
 
 - **Docker Hub:** [alexanderwagnerdev/debian](https://hub.docker.com/r/alexanderwagnerdev/debian)
-- **GitHub Container Registry:** [ghcr.io/alexanderwagnerdev/debian-docker](https://github.com/AlexanderWagnerDev/debian-docker/pkgs/container/debian-docker)
-- **GitHub Repository:** [AlexanderWagnerDev/debian-docker](https://github.com/AlexanderWagnerDev/debian-docker)
+- **GitHub Container Registry:**
+  [ghcr.io/alexanderwagnerdev/debian-docker](https://github.com/AlexanderWagnerDev/debian-docker/pkgs/container/debian-docker)
+- **GitHub Repository:**
+  [AlexanderWagnerDev/debian-docker](https://github.com/AlexanderWagnerDev/debian-docker)
 
-## 📄 Lizenz
+### 📄 Lizenz
 
 Dieses Projekt ist Open Source und unter der GPL 3.0-Lizenz verfügbar.
